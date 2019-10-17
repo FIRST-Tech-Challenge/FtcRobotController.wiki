@@ -5,11 +5,11 @@ If you are using a Control Hub, then you will need to use an external webcam, si
 
 If you are using an Android phone as your Robot Controller, then you have the option of using an external webcam instead of the phone's built-in camera.  This allows the camera and RC phone to each be placed in a convenient, safe and effective location on the robot.  However, this also adds cost and weight, and the robot wiring is more complex.  
 
-Video feed and image preview are available on the RC and DS devices
+Video feed and image preview are available on the RC and DS devices with a webcam.
 
 ## Type of External Camera
 
-Theoretically, any USB Video Class (UVC) compliant camera should work with the FTC system.  However, FIRST recommends using UVC cameras from Logitech.  The following cameras have been tested and calibrated to work accurately with FTC software:
+Theoretically, any USB Video Class (UVC) camera should work with the FTC system.  However, FIRST recommends using UVC web cameras from Logitech.  The following cameras have been tested and calibrated to work accurately with FTC software:
 
 *	[Logitech C270 HD Webcam](https://www.logitech.com/en-us/product/hd-webcam-c270)
 *	[Logitech C310 HD Webcam](https://www.logitech.com/en-us/product/hd-webcam-c310?crid=34) 
