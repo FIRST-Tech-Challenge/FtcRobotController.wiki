@@ -13,7 +13,7 @@ Calibrating a UVC camera is an optional, advanced task.  Instructions for creati
 
 ## Connecting the Camera
 
-The UVC camera plugs directly into the USB 2.0 port on the REV Control Hub.  Unlike the REV Expansion Hub, there is no need for an external USB hub.
+The UVC camera plugs directly into the USB 2.0 port on the REV Control Hub.  Unlike the REV Expansion Hub, there is no need for an external powered USB hub.
 
 <p align="center">[[/images/Using-an-External-Webcam-with-Control-Hub/USB-camera-Control-Hub.jpg|Control Hub and webcam.]]<p>
 
