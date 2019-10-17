@@ -26,5 +26,4 @@ The UVC camera plugs directly into the USB 2.0 port on the REV Control Hub.  Unl
 
 <p align="center">[[/images/Using-an-External-Webcam/USB-camera-Control-Hub.jpg|Control Hub and webcam.]]<p>
 
-
 <p align="center"><img src="https://github.com/FIRST-Tech-Challenge/WikiSupport/blob/master/uvc/images/uvcdiagram.png" width="400"><br/>
