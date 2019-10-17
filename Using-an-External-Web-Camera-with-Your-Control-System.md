@@ -9,13 +9,11 @@ Video feed and image preview are available on the RC and DS devices
 
 ## Type of External Camera
 
-Theoretically, any USB Video Class (UVC) compliant camera should work with the FTC system.  The following cameras have been tested and calibrated to work accurately with FTC software:
+Theoretically, any USB Video Class (UVC) compliant camera should work with the FTC system.  However, FIRST recommends using UVC cameras from Logitech.  The following cameras have been tested and calibrated to work accurately with FTC software:
 
 *	[Logitech C270 HD Webcam](https://www.logitech.com/en-us/product/hd-webcam-c270)
 *	[Logitech C310 HD Webcam](https://www.logitech.com/en-us/product/hd-webcam-c310?crid=34) 
 *	[Logitech C920 HD Webcam](https://www.logitech.com/en-us/product/hd-pro-webcam-c920s?crid=34)
-
-As a general rule, Logitech UVC webcams seem to work well with the FTC software.  
 
 Calibrating a UVC camera is an optional, advanced task.  Instructions for creating a calibration file are in the comments of the [_teamwebcamcalibrations.xml_](https://github.com/ftctechnh/ftc_app/blob/master/TeamCode/src/main/res/xml/teamwebcamcalibrations.xml) file in the ftc_app project folder (visit this [link](https://github.com/ftctechnh/ftc_app/blob/master/TeamCode/src/main/res/xml/teamwebcamcalibrations.xml) for an online copy of the file).
 
