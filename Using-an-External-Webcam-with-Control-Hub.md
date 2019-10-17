@@ -1,7 +1,7 @@
 ## Introduction
 The FTC Game Manual Part 1 allows USB Video Class (UVC) cameras for robot vision tasks. If you are using a REV Robotics Control Hub, then you will need to use an external webcam, since the Control Hub does not include a built-in camera. This document describes how to connect, configure and use an external webcam with a Control Hub.
 
-Special Thanks to Chris Johannesen of Westside Robotics (Los Angeles) for putting together this documentation.
+Special thanks to Chris Johannesen of Westside Robotics (Los Angeles) for putting together this documentation.
 
 ## Type of External Camera
 
