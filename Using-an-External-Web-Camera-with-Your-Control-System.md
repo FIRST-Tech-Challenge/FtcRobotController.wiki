@@ -1,7 +1,7 @@
 ## Introduction
 The FTC Game Manual Part 1 allows USB Video Class (UVC) compatible cameras for robot vision tasks.  Teams may use an external camera instead of the Robot Controller (RC) phone’s built-in camera.
 
-If you are using a Control Hub and would like to incorporate computer vision into your op mode, then you will need to use an external webcam.
+If you are using a Control Hub and would like to incorporate computer vision into your op mode, then you will need to use an external webcam, since the Control Hub does not include a camera.
 
 If you are using an Android phone as your Robot Controller, then you have the option of using an external webcam instead of the phone's built-in camera.  This allows the camera and RC phone to each be placed in a convenient, safe and effective location on the robot.  However, this also adds cost and weight, and the robot wiring is more complex.  
 
