@@ -26,4 +26,13 @@ The UVC camera plugs directly into the USB 2.0 port on the REV Control Hub.  Unl
 
 <p align="center">[[/images/Using-an-External-Webcam/USB-camera-Control-Hub.jpg|Control Hub and webcam.]]<p>
 
+### Camera Configuration
+
+Before using the external camera, it must be added to the active configuration file as a USB-connected device.
+
+Use the Configure Robot menu item on the paired Driver Station phone to add the webcam as a USB-connected device to an existing or newly created configuration file.  Note that the Scan operation for the Configure Robot activity should detect the webcam and give it a default name of "Webcam 1".
+
+You can keep this default name (the sample modes reference this name) or change it.  If you change the webcam name, make sure your op modes refer to this new name.
+
+
 <p align="center"><img src="https://github.com/FIRST-Tech-Challenge/WikiSupport/blob/master/uvc/images/uvcdiagram.png" width="400"><br/>
