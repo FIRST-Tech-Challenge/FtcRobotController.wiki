@@ -1,5 +1,5 @@
 ## Introduction
-The FTC Game Manual Part 1 allows USB Video Class (UVC) compatible cameras for robot vision tasks.  Teams may use an external camera instead of the Robot Controller (RC) phone’s built-in camera.
+The FTC Game Manual Part 1 allows USB Video Class (UVC) compatible cameras for robot vision tasks. 
 
 If you are using a Control Hub, then you will need to use an external webcam, since the Control Hub does not include a camera.
 
