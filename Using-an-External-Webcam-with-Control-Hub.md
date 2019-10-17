@@ -1,5 +1,5 @@
 ## Introduction
-The FTC Game Manual Part 1 allows USB Video Class (UVC) compatible cameras for robot vision tasks. 
+The FTC Game Manual Part 1 allows USB Video Class (UVC) cameras for robot vision tasks. 
 
 If you are using a Control Hub, then you will need to use an external webcam, since the Control Hub does not include a built-in camera.
 
