@@ -1,6 +1,5 @@
 # Index
-  * [Problem with Editing a Committed Match in FTC Live Scoring Software v1.1.1 (*Listed 10/22/19*)
-T.](Troubleshooting#problem-with-editing-a-committed-match-in-ftc-live-scoring-software-v111-listed-102219)
+  * [Problem with Editing a Committed Match in FTC Live Scoring Software v1.1.1 (*Listed 10/22/19*)](Troubleshooting#problem-with-editing-a-committed-match-in-ftc-live-scoring-software-v111-listed-102219)
   * [Problem with the Direction of some GoBilda motors (*Listed 10/3/19*).](Troubleshooting#problem-with-the-direction-of-some-gobilda-motors-listed-10319)
   * [Problem with UVC Webcam support and version 5.2 software (*Listed 09/20/19*)](Troubleshooting#problem-with-uvc-webcam-support-and-version-52-software-listed-092019)
   * [Wi-Fi Blocker at Venue (*Listed 01/2019*)](Troubleshooting#wi-fi-blocker-at-venue-listed-012019)
