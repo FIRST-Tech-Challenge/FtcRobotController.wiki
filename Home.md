@@ -21,4 +21,4 @@ For additional information about using the _FIRST_ Tech Challenge control system
 
 Also, if you have questions regarding the control system, please visit the _FIRST_ Tech Challenge online technology forum:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;https://ftcforum.usfirst.org/forum/ftc-technology
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;https://ftcforum.firstinspires.org/forum/ftc-technology
