@@ -28,7 +28,7 @@ If a team encounters this problem, they will need to reverse the polarity of the
 
 Details of the problem can be found here:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Warning about goBILDA motor directions](https://ftcforum.usfirst.org/forum/ftc-technology/75167-warning-about-gobilda-motor-directions)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Warning about goBILDA motor directions](https://ftcforum.firstinspires.org/forum/ftc-technology/75167-warning-about-gobilda-motor-directions)
 
 ### Problem with UVC Webcam support and version 5.2 software (*Listed 09/20/19*).
 There is a known issue with the USB Video Class (UVC) external web camera support and the v5.2 FTC Robot Controller software. This problem affects Android Studio, Blocks and OnBot Java teams who are using the v5.2 software and an external webcam.  It does not affect teams who are using the internal camera of an Android Robot Controller phone.
@@ -150,7 +150,7 @@ The Motorola E4 phone is approved for use in the _FIRST_ Tech Challenge.  In fal
 
 There is a thread on the FTC Technology Forum that describes the problem:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;https://ftcforum.usfirst.org/forum/ftc-technology/67146-moto-e4-phones-disconnecting
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;https://ftcforum.firstinspires.org/forum/ftc-technology/67146-moto-e4-phones-disconnecting
 
 The posts suggest that the problem occurs when the Motorola E4 phone is acting as the Driver Station.  The phone seems to temporarily disconnect from the Robot Controller and then it quickly reconnects.  This can cause a problem when teams experience such a disconnect during a match.
 
