@@ -7,3 +7,4 @@
 6. [Using TensorFlow Lite for Object Detection](Using-TensorFlow-Lite-for-Mineral-Detection)
 7. [Using an External Webcam with Control Hub](Using-an-External-Webcam-with-Control-Hub)
 8. [Using an External UVC Camera and a Powered USB Hub](Using-an-External-UVC-Camera-and-a-Powered-USB-Hub)
+9. [Using Computer Vision in the FIRST Tech Challenge](Using-Computer-Vision-in-FTC)
