@@ -27,7 +27,7 @@ This tutorial describes the Op Modes provided in the FTC Blocks sample menu:
 
 [_ConceptVuforiaNavSkystone.blk_](images/Using-Computer-Vision/Vuforia-for-Blocks/ConceptVuforiaNavSkystone.png)<br>
 <u>and</u><br>
-_ConceptVuforiaNavSkystoneWebcam.blk_
+[_ConceptVuforiaNavSkystoneWebcam.blk_](images/Using-Computer-Vision/Vuforia-for-Blocks/ConceptVuforiaNavSkystoneWebcam.png)
 
 Java samples are also available in OnBot Java and Android Studio:
 
