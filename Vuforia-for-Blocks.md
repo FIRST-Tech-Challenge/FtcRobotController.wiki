@@ -25,7 +25,7 @@ For the image on the Skystone, which can move on the field, Vuforia reports the 
 
 This tutorial describes the Op Modes provided in the FTC Blocks sample menu:
 
-_ConceptVuforiaNavSkystone.blk_<br>
+[_ConceptVuforiaNavSkystone.blk_](images/Using-Computer-Vision/Vuforia-for-Blocks/ConceptVuforiaNavSkystone.png)<br>
 <u>and</u><br>
 _ConceptVuforiaNavSkystoneWebcam.blk_
 
