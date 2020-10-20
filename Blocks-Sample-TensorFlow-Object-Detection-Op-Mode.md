@@ -6,7 +6,7 @@ You can use the sample "ConceptTensorFlowObjectDetection" as a template to creat
 
 Press "OK" to create the new Op Mode.
 
-<p align="center">[[/images/Using-Computer-Vision/blocksConceptTensorFlowWebcam.png]]<br/>Create an Op Mode with ConceptTensorFlowObjectDetection as its template.<p> 
+<p align="center">[[/images/Blocks-Sample-TensorFlow-Object-Detection-Op-Mode/blocksConceptTensorFlowWebcam.png]]<br/>Create an Op Mode with ConceptTensorFlowObjectDetection as its template.<p> 
 
 Your new Op Mode should appear in the editing pane of the Blocks Development Tool screen.
 
