@@ -88,3 +88,6 @@ When the example Op Mode is no longer active (i.e., when the user has pressed th
 
 <p align="center"><img src="https://github.com/FIRST-Tech-Challenge/WikiSupport/blob/master/tensorflow/images/blocksTensorFlowDeactivate.png" width="400"><br/>Deactivate TensorFlow.<p>
 
+### Using a Custom Inference Model
+
+
