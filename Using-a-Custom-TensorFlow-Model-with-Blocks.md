@@ -17,7 +17,7 @@ Once you have the file downloaded to your laptop, you need to upload it to the R
 
 <p align="center">[[/images/Using-a-Custom-TensorFlow-Model-with-Blocks/manage.png]]<br/>Press the Download button to download the .tflite file.<p>
 
-Towards the bottom of the screen, click on the "Select TensorflowLite Model File" button to open a dialog box that you can use to find and select your .tflite file.
+Scroll towards the bottom of the screen, and click on the "Select TensorflowLite Model File" button to open a dialog box that you can use to select your .tflite file.
 
 <p align="center">[[/images/Using-a-Custom-TensorFlow-Model-with-Blocks/selectFile.png]]<br/>Press the Download button to download the .tflite file.<p>
 
