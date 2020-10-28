@@ -64,7 +64,7 @@ Press the "Save Op Mode" button to save your changes.  Then run the op mode.  Th
 ### Testing Your Op Mode
 You can use the following images (and point the camera at your computer's screen) to test your op mode.
 
-[Stone Image](/images/Using-a-Custom-TensorFlow-Model-with-Blocks/setZoom.png)
-
+* [Stone Image](https://raw.githubusercontent.com/wiki/ftctechnh/FtcRobotController/images/Using-a-Custom-TensorFlow-Model-with-Blocks/stone.jpg)
+* [Skystone Image](https://raw.githubusercontent.com/wiki/ftctechnh/FtcRobotController/images/Using-a-Custom-TensorFlow-Model-with-Blocks/skystone.jpg)
 
 
