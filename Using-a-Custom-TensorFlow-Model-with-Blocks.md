@@ -1,0 +1,25 @@
+### Introduction
+The Blocks Development Tool includes a sample op mode that demonstrates how a user can load a custom inference model.  In this example, we will load a TensorFlow inference model from a prior FIRST Tech Challenge season.
+
+### Downloading the .tflite Model
+The Robot Controller allows you to load an inference model that is in the form of a TensorFlow Lite (.tflite) file.  If you are a very advanced user, you can use [Google's TensorFlow Object Detection API](https://github.com/tensorflow/models/tree/master/research/object_detection) to create your own custom inference model.  In this example, however, we will use a .tflite file from a prior season (Skystone).
+
+The inference model is available on GitHub at the following link:
+
+[Skystone Tflite File](https://github.com/FIRST-Tech-Challenge/SkyStone/blob/master/FtcRobotController/src/main/assets/Skystone.tflite)
+
+Press the "Download" button to download the file from GitHub to your local device.
+
+<p align="center">[[/images/Using-a-Custom-TensorFlow-Model-with-Blocks/downloadTflite.png]]<br/>Press the Download button to download the .tflite file.<p>
+
+### Uploading the .tflite Model to the Robot Controller
+Once you have the file downloaded to your laptop, you need to upload it to the Robot Controller.  Connect your laptop to your Robot Controller's wireless network and navigate to the "Manage" page of the system:
+
+<p align="center">[[/images/Using-a-Custom-TensorFlow-Model-with-Blocks/manage.png]]<br/>Press the Download button to download the .tflite file.<p>
+
+Towards the bottom of the screen, click on the "Select TensorflowLite Model File" button to open a dialog box that you can use to find and select your .tflite file.
+
+<p align="center">[[/images/Using-a-Custom-TensorFlow-Model-with-Blocks/selectFile.png]]<br/>Press the Download button to download the .tflite file.<p>
+
+
+
