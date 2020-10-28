@@ -15,11 +15,11 @@ Press the "Download" button to download the file from GitHub to your local devic
 ### Uploading the .tflite Model to the Robot Controller
 Once you have the file downloaded to your laptop, you need to upload it to the Robot Controller.  Connect your laptop to your Robot Controller's wireless network and navigate to the "Manage" page of the system:
 
-<p align="center">[[/images/Using-a-Custom-TensorFlow-Model-with-Blocks/manage.png]]<br/>Press the Download button to download the .tflite file.<p>
+<p align="center">[[/images/Using-a-Custom-TensorFlow-Model-with-Blocks/manage.png]]<br/>Connect to the Robot Controller's wireless network and navigate to the Manage page.<p>
 
 Scroll towards the bottom of the screen, and click on the "Select TensorflowLite Model File" button to open a dialog box that you can use to select your .tflite file.
 
-<p align="center">[[/images/Using-a-Custom-TensorFlow-Model-with-Blocks/selectFile.png]]<br/>Press the Download button to download the .tflite file.<p>
+<p align="center">[[/images/Using-a-Custom-TensorFlow-Model-with-Blocks/selectFile.png]]<br/>Press the Select TensorflowLite Model File button.<p>
 
 
 
