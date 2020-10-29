@@ -1,0 +1,1 @@
+Teams have the option of using a custom TensorFlow Lite object detection model that was trained to detect objects other than the current season's game elements.  This tutorial demonstrates how use a pretrained 
