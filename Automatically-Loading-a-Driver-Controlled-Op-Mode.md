@@ -31,5 +31,7 @@ Should you wish to not be required to manually enable and configure the preselec
 
 Blockly users can make use of this feature as well, through a new dropdown in the Blockly program editor.
 
+<p align="center">[[/images/Automatically-Loading-a-Driver-Controlled-Op-Mode/preselectBlocks.png]]<br/>You can preselect a teleop op mode mode using the Blocks editor.<p> 
+
 
 
