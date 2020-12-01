@@ -16,7 +16,7 @@ Note that in order for the preselect button to be visible,  the selected op mode
 
 To activate it, simply tap the (translucent) button and select an op mode. The button will then become fully opaque and the name of the preselected op mode will appear adjacent to the button. This indicates the feature is active.
 
-<p align="center">[[/images/Automatically-Loading-a-Driver-Controlled-Op-Mode/selectTeleOp.png]]<br/>Select the driver controlled op mode to be auto-loaded. Driver must still press the Init button for safety reasons.<p> 
+<p align="center">[[/images/Automatically-Loading-a-Driver-Controlled-Op-Mode/selectTeleOp.png]]<br/>Select the driver controlled op mode to be auto-loaded.<p> 
 
 Should you then wish to disable it, simply long press the preselect button. It will become translucent again and the text adjacent to it will disappear. 
 
