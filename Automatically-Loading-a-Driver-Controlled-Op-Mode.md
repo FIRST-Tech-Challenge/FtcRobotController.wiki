@@ -29,7 +29,7 @@ Should you wish to not be required to manually enable and configure the preselec
 ```
 <p align="center">Use the preselectTeleOp parameter to specify a preselected op mode.<p> 
 
-Blocks users can make use of this feature as well, through a new dropdown in the Blockls program editor.
+Blocks users can make use of this feature as well, through a new dropdown in the Blocks program editor.
 
 <p align="center">[[/images/Automatically-Loading-a-Driver-Controlled-Op-Mode/preselectBlocks.png]]<br/>You can preselect a teleop op mode mode using the Blocks editor.<p> 
 
