@@ -32,7 +32,7 @@ Before you can import the FTC project into Android Studio, you must first extrac
 
 <p align="center">[[/images/Downloading-the-Android-Studio-Project/ProvideName.jpg]]<p>
 
-Highlight the suggested name for the destination folder (in the figure above, the suggested name is “SkyStone-5.0”) and change the destination folder name into something more user friendly.  In this example, we will change the name of the destination folder to “mycopy”.
+Highlight the suggested name for the destination folder (in the figure above, the suggested name is “FtcRobotController-6.0”) and change the destination folder name into something more user friendly.  In this example, we will change the name of the destination folder to “mycopy”.
 
 <p align="center">[[/images/Downloading-the-Android-Studio-Project/Rename.jpg]]<p>
 
