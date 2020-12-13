@@ -41,7 +41,7 @@ After you have renamed the destination folder, extract the contents of the archi
 Once you have successfully extracted the contents of the archived file, you are ready to import the FTC project into Android Studio.
 
 ### Importing the FTC Project into Android Studio
-In order to import the FTC Project, you will need to launch the Android Studio software on your computer.  On the main Android Studio Welcome screen, select the option to “Import project (Eclipse, ADT, Gradle, etc.)” to begin the import process.
+In order to import the FTC Project, you will need to launch the Android Studio software on your computer.  On the main Android Studio Welcome screen, select the option to “Import project (Gradle, Eclipse, ADT,  etc.)” to begin the import process.
 
 <p align="center">[[/images/Downloading-the-Android-Studio-Project/SelectImport.jpg]]<p>
 
