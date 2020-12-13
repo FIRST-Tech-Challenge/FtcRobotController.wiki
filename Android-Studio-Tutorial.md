@@ -16,7 +16,6 @@ Android Studio is an advanced integrated development environment for creating An
     * [Configuring Your Hardware](Configuring-Your-Hardware)
 3. Installing Android Studio
     * [Downloading and Installing Android Studio](Installing-Android-Studio)
-    * [Disabling Android Studio Instant Run](Disabling-Android-Studio-Instant-Run)
     * [Downloading the FTC Android Studio Project](Downloading-the-Android-Studio-Project-Folder)
 4. Writing an Op Mode
     * [Enabling Developer Options](Enabling-Developer-Options)
