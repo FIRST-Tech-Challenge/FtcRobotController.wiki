@@ -45,7 +45,7 @@ In order to import the FTC Project, you will need to launch the Android Studio s
 
 <p align="center">[[/images/Downloading-the-Android-Studio-Project/SelectImport.jpg]]<p>
 
-Android Studio should prompt you to select the project folder that you would like to import.  Use the file browser in the pop up dialog box to locate and then select the folder that you extracted in an section of this document.  Make sure you select the extracted project folder (and not the .ZIP file which might have a similar name to the extracted folder).  Hit the “OK” button to import the selected project into Android Studio.
+Android Studio should prompt you to select the project folder that you would like to import.  Use the file browser in the pop up dialog box to locate and then select the folder that you extracted in an earlier section of this document.  Make sure you select the extracted project folder (and not the .ZIP file which might have a similar name to the extracted folder).  Hit the “OK” button to import the selected project into Android Studio.
 
 <p align="center">[[/images/Downloading-the-Android-Studio-Project/SelectProjectFolder.jpg]]<p>
 
