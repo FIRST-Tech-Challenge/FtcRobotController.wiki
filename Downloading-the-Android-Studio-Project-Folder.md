@@ -4,7 +4,7 @@ The FTC SDK can be downloaded from a GitHub repository.  GitHub is a web-based v
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;https://github.com/
 
-For the 2019-2020 season and beyond, each new FIRST Tech Challenge season has its own unique public GitHub repository.  
+The software is stored in a repository called "FtcRobotController" under the _FIRST-Tech-Challenge_ GitHub organization.
 
 The current season's public repository can be found at the following address:
 
