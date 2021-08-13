@@ -46,12 +46,12 @@ NOTE: it will take an estimated 5 minutes per phone to complete this task.
 **As of 2021, the FTC apps (v 6.1 and higher) are no longer available on Google Play.** 
 
 The [REV Hardware Client](https://docs.revrobotics.com/rev-control-system/managing-the-control-system/rev-hardware-client) software will allow you to download the apps to FTC devices: REV Control Hub, REV Expansion Hub, REV Driver Hub and other FTC-approved android devices. Here are some of the benefits:
-• Connect to a REV Control Hub via WiFi.
-• One Click update of all software on connected devices.
-• Pre-download software updates without a connected device.
-• Back up and restore user data from Control Hub.
-• Install and switch between DS and RC applications on Android Devices.
-• Access the Robot Control Console on the Control Hub.
+* Connect to a REV Control Hub via WiFi.
+* One Click update of all software on connected devices.
+* Pre-download software updates without a connected device.
+* Back up and restore user data from Control Hub.
+* Install and switch between DS and RC applications on Android Devices.
+* Access the Robot Control Console on the Control Hub.
 
 The FTC app releases are also available on the [FTCRobotController Github repository](https://github.com/ftctechnh/ftc_app/tree/master/doc/apk). It is possible to "side-load" these FTC Android Apps onto the Robot Controller and Driver Station phones. However, this section of the wiki does **not** include instructions on how to side-load these apps.
 
