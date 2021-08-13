@@ -45,7 +45,7 @@ NOTE: it will take an estimated 5 minutes per phone to complete this task.
 ### Installing the FTC Apps
 **As of 2021, the FTC apps (v 6.1 and higher) are no longer available on Google Play.** 
 
-The [REV Hardware Client](https://docs.revrobotics.com/rev-control-system/managing-the-control-system/rev-hardware-client) software will allow you to download the apps to FTC devices: REV Control Hub, REV Expansion Hub, REV Driver Hub and other FTC-approved android devices. Here are some of the benefits:
+The [REV Hardware Client](https://docs.revrobotics.com/rev-control-system/managing-the-control-system/rev-hardware-client) software will allow you to download the apps to FTC devices: REV Control Hub, REV Expansion Hub, REV Driver Hub, and other FTC-approved android devices (_see Updating FTC Apps on Android Phones for more information on updating Android Phones_). Here are some of the benefits:
 * Connect to a REV Control Hub via WiFi.
 * One Click update of all software on connected devices.
 * Pre-download software updates without a connected device.
@@ -54,6 +54,20 @@ The [REV Hardware Client](https://docs.revrobotics.com/rev-control-system/managi
 * Access the Robot Control Console on the Control Hub.
 
 The FTC app releases are also available on the [FTCRobotController Github repository](https://github.com/ftctechnh/ftc_app/tree/master/doc/apk). It is possible to "side-load" these FTC Android Apps onto the Robot Controller and Driver Station phones. However, this section of the wiki does **not** include instructions on how to side-load these apps.
+
+#### Updating FTC Apps and Firmware on REV Devices (REV Expansion Hub, REV Control Hub, REV Driver Hub)
+The [REV Hardware Client](https://docs.revrobotics.com/rev-control-system/managing-the-control-system/rev-hardware-client) software is used to install, uninstall, and update apps and firmware on all REV devices. Simply connect the device via USB to your PC with the REV Hardware Client installed, launch the REV Hardware Client software, and the software will detect connected hardware. Once detected the REV Hardware Client can then [update the FTC Robot App (on a REV Control Hub)](https://docs.revrobotics.com/rev-control-system/managing-the-control-system/updating-robot-controller-application), [update the FTC Driver App (on a REV Driver Hub)](https://docs.revrobotics.com/rev-control-system/managing-the-control-system/updating-the-driver-hub), or [update firmware](https://docs.revrobotics.com/rev-control-system/managing-the-control-system/updating-firmware) on the device. 
+
+#### Updating FTC Apps on Android Phones
+The [REV Hardware Client](https://docs.revrobotics.com/rev-control-system/managing-the-control-system/rev-hardware-client) software is used to install, uninstall, and update apps on Android phones [similar to updating the REV Driver Hub Driver Station App](https://docs.revrobotics.com/rev-control-system/managing-the-control-system/updating-the-driver-hub). However, the phones must have _**Developer Options**_ enabled in order for the phone to be properly recognized and updated by the REV Hardware Client software. The process for enabling Developer Options is as follows:
+
+| Step| Image |
+| ----------- | :---: |
+| 1. Go to "Settings", then tap "About device" or "About phone". | [[/images/Configuring-Your-Android-Devices/1-developer-options.jpg]] |
+| 2. Scroll down, then tap "Build number" seven times.<br/>Depending on your device and operating system, you may <br/>need to tap "Software information", then tap "Build number"<br/>seven times. | [[/images/Configuring-Your-Android-Devices/2a-developer-options.jpg]] [[/images/Configuring-Your-Android-Devices/2b-developer-options.jpg]]|
+| 3. Enter your pattern, PIN or password to enable the<br/> Developer options menu. | |
+| 4. The "Developer options" menu will now appear in your<br/> Settings menu. Depending on your device, it may appear<br/> under Settings > General > Developer options. | [[/images/Configuring-Your-Android-Devices/4-developer-options.jpg]] |
+| 5. To disable the Developer options at any time, tap the switch. | [[/images/Configuring-Your-Android-Devices/5-developer-options.gif]] |
 
 ### Placing Phones into Airplane Mode with Wi-Fi On
 For the FIRST Tech Challenge competitions, it is important that you place your Robot Controller and Driver Station phones into Airplane mode but keep their Wi-Fi radios turned on.  This is important because you do not want any of the cellular telephone functions to be enabled during a match.  The cellular telephone functions could disrupt the function of the robot during a match.
