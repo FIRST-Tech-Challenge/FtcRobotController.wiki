@@ -64,7 +64,7 @@ The [REV Hardware Client](https://docs.revrobotics.com/rev-control-system/managi
 | Step| Image |
 | ----------- | :---: |
 | 1. Go to "Settings", then tap "About device" or "About phone". | [[/images/Configuring-Your-Android-Devices/1-developer-options.jpg]] |
-| 2. Scroll down, then tap "Build number" seven times.<br/>Depending on your device and operating system, you may <br/>need to tap "Software information", then tap "Build number"<br/>seven times. | [[/images/Configuring-Your-Android-Devices/2a-developer-options.jpg]] [[/images/Configuring-Your-Android-Devices/2b-developer-options.jpg]]|
+| 2. Scroll down, then tap "Build number" seven times.<br/>Depending on your device and operating system, you <br/>may need to tap "Software information", then tap <br/>"Build number" seven times. | [[/images/Configuring-Your-Android-Devices/2a-developer-options.jpg]] [[/images/Configuring-Your-Android-Devices/2b-developer-options.jpg]]|
 | 3. Enter your pattern, PIN or password to enable the<br/> Developer options menu. | |
 | 4. The "Developer options" menu will now appear in your<br/> Settings menu. Depending on your device, it may appear<br/> under Settings > General > Developer options. | [[/images/Configuring-Your-Android-Devices/4-developer-options.jpg]] |
 | 5. To disable the Developer options at any time, tap the switch. | [[/images/Configuring-Your-Android-Devices/5-developer-options.gif]] |
