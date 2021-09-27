@@ -1,4 +1,4 @@
-### Table of Contents
+### Table of Contents 
 1. [Identifying Vuforia VuMarks](Identifying-Vuforia-VuMarks)
 2. [Writing an I2C Driver](Writing-an-I2C-Driver)
 3. [Using Two Expansion Hubs](Using-Two-Expansion-Hubs)
