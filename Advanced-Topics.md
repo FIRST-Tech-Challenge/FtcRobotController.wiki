@@ -9,3 +9,5 @@
 8. [Using an External UVC Camera and a Powered USB Hub](Using-an-External-UVC-Camera-and-a-Powered-USB-Hub)
 9. [Using Computer Vision in the FIRST Tech Challenge](Using-Computer-Vision-in-FTC)
 10. [Blocks Sample Op Mode for TensorFlow Object Detection - Freight Frenzy](https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Blocks-Sample-Op-Mode-for-TensorFlow-Object-Detection)
+11. [Java Sample Op Mode for TensorFlow Object Detection - Freight Frenzy](https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Java-Sample-Op-Mode-for-TensorFlow-Object-Detection)
+
