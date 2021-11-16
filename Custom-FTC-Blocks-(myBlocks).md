@@ -1,5 +1,5 @@
 
-# Introduction to myBlocks
+# Introduction
 
 This tutorial shows how to make **custom FTC Blocks**, to be used in regular Blocks programs.  These **"myBlocks"** are programmed in Java, with OnBot Java or Android Studio.
 
@@ -19,7 +19,7 @@ Hats off to Google engineer [Liz Looney](https://github.com/lizlooney) for this 
 - This tutorial builds myBlocks with [OnBot Java](https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/OnBot-Java-Tutorial), a programming tool running on the Control Hub or Robot Controller (RC) phone.  Students already using [Android Studio](https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Android-Studio-Tutorial) can easily follow the same programming.
 - This tutorial does <u>not</u> teach [Java](https://en.wikipedia.org/wiki/Java_(programming_language)) or OnBot Java (OBJ), beyond the bare minimum needed for basic myBlocks.
 
-[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
+[<p align="right"><i>Return to Top</i>](#introduction)<p>
 
 # Simple Example: create myGreeting
 
@@ -87,7 +87,7 @@ That's it for the Java!  Click the wrench icon to **_Build Everything_** includi
 
 > <i>Note: this tutorial intends for you to **manually type** the Java code above.  OnBot Java helps by suggesting some code as you type, and by entering import statements when classes are used.  Android Studio helps even more.  If you require pre-typed text of this example, click [here](https://github.com/WestsideRobotics/FTCmyBlocks/blob/main/Examples/SampleMyBlocks_v00.java).</i>
 
-[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
+[<p align="right"><i>Return to Top</i>](#introduction)<p>
 
 # Simple Example: run myGreeting
 
@@ -125,7 +125,7 @@ In the **```key```** socket, type **A greeting for you**.  At the **```text```**
 
 This tutorial has three more sections with myBlocks guidelines, followed by **six examples** for you to re-type in OnBot Java and test in Blocks.  Enjoy!
 
-[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
+[<p align="right"><i>Return to Top</i>](#introduction)<p>
 
 # Annotation Details
 
@@ -167,7 +167,7 @@ Two more optional annotation labels, not illustrated here, are:
 - **heading**, such as "My Amazing myBlock"
 - **color**, without quotes, just a color number.  For example 155 is green, 255 is blue.  Check it out!
 
-[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
+[<p align="right"><i>Return to Top</i>](#introduction)<p>
 
 # More about Parameter Types
 
@@ -193,7 +193,7 @@ Some final notes about **parameter types**:
 - For method parameters declared as ```byte```, ```java.lang.Byte```, ```short```, ```java.lang.Short```, ```int```, ```java.lang.Integer```, ```long```, or ```java.lang.Long```, the myBlock will accept any input Block that returns a number and will round that value to the nearest whole number.
 - If your myBlock method uses a parameter with only **one text character**, you may use (instead of type ```String```) type ```char``` or ```java.lang.Character```.  In that case, the myBlock's input socket will accept any Block that returns text and will use **only the first character** in the text string.
 
-[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
+[<p align="right"><i>Return to Top</i>](#introduction)<p>
 
 # Editing a myBlock
 
@@ -220,7 +220,7 @@ This tutorial has covered these basic requirements so far:
 
 The rest of this tutorial gives **examples** that you can **re-type in OnBot Java** and **test in Blocks**.  Try making changes and adding features!
 
-[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
+[<p align="right"><i>Return to Top</i>](#introduction)<p>
 
 # Hardware Example: control a servo
 
@@ -267,7 +267,7 @@ A **different version** (gamepad-controlled, fully commented) of the above Java 
 
 The final ```.sleep``` Block allows any telemetry to remain visible on the DS screen, before this sample OpMode ends.
 
-[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
+[<p align="right"><i>Return to Top</i>](#introduction)<p>
 
 # Driving Example
 
@@ -291,7 +291,7 @@ As programmer, you could modify this example in many ways, such as:
 - the second and third parameters could be **'hard-coded'** into the myBlock, if they will never change
 - those 2 variables could be initialized in a **non-myBlock method** and used by multiple myBlock methods in that same Java class
 
-[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
+[<p align="right"><i>Return to Top</i>](#introduction)<p>
 
 # Timer Example
 
@@ -338,7 +338,7 @@ Again, the comment field is the only way to communicate with future users of you
 
 > <i>Note: this tutorial intends for you to **manually type** the Java code above.  OnBot Java helps by suggesting some code as you type, and by entering import statements when classes are used.  Android Studio helps even more.  If you require pre-typed text of this example, click [here](https://github.com/WestsideRobotics/FTCmyBlocks/blob/main/Examples/SampleMyBlocks_v03.java).  The linked copy includes more Java comments, omitted above to focus on the Java code.  Also not shown are the package and import statements.</i>
 
-[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
+[<p align="right"><i>Return to Top</i>](#introduction)<p>
 
 # Example: non-myBlock methods
 
@@ -371,7 +371,7 @@ Here are the Robot A and Robot B myBlocks, each with its **comment** balloon and
 
 > <i>Note: this tutorial intends for you to **manually type** the Java code above.  If you require pre-typed text of this example, click [here](https://github.com/WestsideRobotics/FTCmyBlocks/blob/main/Examples/SampleMyBlocks_v04.java).  The linked copy includes a proper/full amount of Java commenting, omitted above to focus on the Java code.  Also not shown are the package and import statements.</i>
 
-[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
+[<p align="right"><i>Return to Top</i>](#introduction)<p>
 
 # Example: Read-Write File Access
 
@@ -407,7 +407,7 @@ Instead, read the file once and store the relevant data in a variable or array. 
 
 The same suggestion might apply to reading sensors and encoders, if the data are not changing and are needed only once.
 
-[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
+[<p align="right"><i>Return to Top</i>](#introduction)<p>
 
 # Example: Modify Telemetry Settings
 
@@ -427,7 +427,7 @@ Here's the Java code for the method only:
 
 Want to verify this actually works?  Another, slightly more advanced myBlock allows measuring the time between Telemetry updates; it's posted [here](https://github.com/WestsideRobotics/FTCmyBlocks/blob/main/Examples/W_myBlocks_Telemetry_v02.java).  That myBlock can be used in a Blocks program like [this](https://github.com/WestsideRobotics/FTCmyBlocks/blob/main/Examples/W_Telemetry_myBlocks_v02.blk); download the raw **.blk file** and click the **Upload Op Mode** button at the main Blocks menu.  Read all comments and instructions.
 
-[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
+[<p align="right"><i>Return to Top</i>](#introduction)<p>
 
 # Ideas for Other myBlocks
 
@@ -437,7 +437,7 @@ MyBlocks offer great potential for creativity and robot capability.  Start by pr
 
 - Create driving actions with **multiple sensor controls**.  For example, gyro-based steering towards a distance goal (ultrasonic or vision target).  Or Run_To_Position while following a line.  A myBlock can provide Blocks users with controls previously considered too complex.
 
-- Provide access to **External Libraries**, new for FTC SDK 7.0.  More info is [here](External-Libraries-in-OnBot-Java-and-Blocks#introduction).
+- Provide access to **External Libraries**, new for FTC SDK 7.0.  More info is [here](External-Libraries-in-OnBot-Java-and-Blocks).
 
 - One of the above examples controls a servo specified by the Blocks user.  This could lead to a **family of separate myBlocks** to interact with 1 device, 2 devices, etc.  Or a generic single myBlock could interact with, say, up to 4 DC motors.  The Java method would process only those DC motors with a filled-in parameter name.
 
@@ -455,11 +455,11 @@ Here are some tips for efficiency, from the developer Liz Looney:
 
 - Limit the number of parameters. If your myBlock needs certain information that won't change during the OpMode, use an **initialize method** that's called once at the start of the OpMode. The initialize method stores that information, to avoid repeatedly passing the same parameter each time the myBlock is called.
 
-[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
+[<p align="right"><i>Return to Top</i>](#introduction)<p>
 
 # Summary: Benefits of myBlocks
 
-1. MyBlocks now provide access to the full range of Java in the FTC Software Development Kit (SDK).  Blocks programming can now perform tasks **previously unavailable** to Blocks-only teams.  This now includes [External Libraries](External-Libraries-in-OnBot-Java-and-Blocks#introduction).
+1. MyBlocks now provide access to the full range of Java in the FTC Software Development Kit (SDK).  Blocks programming can now perform tasks **previously unavailable** to Blocks-only teams.  This now includes [External Libraries](External-Libraries-in-OnBot-Java-and-Blocks).
 
 2. MyBlocks can neatly package previously **long or complex Functions** in FTC Blocks.
 
@@ -471,7 +471,7 @@ Here are some tips for efficiency, from the developer Liz Looney:
 
 .
 
-[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
+[<p align="right"><i>Return to Top</i>](#introduction)<p>
 
 
 <i>Questions, comments and corrections to westsiderobotics@verizon.net</i>
