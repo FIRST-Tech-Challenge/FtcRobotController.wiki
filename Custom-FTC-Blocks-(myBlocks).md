@@ -19,10 +19,6 @@ Hats off to Google engineer [Liz Looney](https://github.com/lizlooney) for this 
 - This tutorial builds myBlocks with [OnBot Java](https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/OnBot-Java-Tutorial), a programming tool running on the Control Hub or Robot Controller (RC) phone.  Students already using [Android Studio](https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Android-Studio-Tutorial) can easily follow the same programming.
 - This tutorial does <u>not</u> teach [Java](https://en.wikipedia.org/wiki/Java_(programming_language)) or OnBot Java (OBJ), beyond the bare minimum needed for basic myBlocks.
 
-<!--
-<p align="right"><i> [Return to Top](#introduction-to-myblocks) </i><p>
--->
-
 [<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
 
 # Simple Example: create myGreeting
@@ -91,7 +87,7 @@ That's it for the Java!  Click the wrench icon to **_Build Everything_** includi
 
 > <i>Note: this tutorial intends for you to **manually type** the Java code above.  OnBot Java helps by suggesting some code as you type, and by entering import statements when classes are used.  Android Studio helps even more.  If you require pre-typed text of this example, click [here](https://github.com/WestsideRobotics/FTCmyBlocks/blob/main/Examples/SampleMyBlocks_v00.java).</i>
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Custom-FTC-Blocks-(myBlocks)]]</i><p>
+[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
 
 # Simple Example: run myGreeting
 
@@ -129,7 +125,7 @@ In the **```key```** socket, type **A greeting for you**.  At the **```text```**
 
 This tutorial has three more sections with myBlocks guidelines, followed by **six examples** for you to re-type in OnBot Java and test in Blocks.  Enjoy!
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Custom-FTC-Blocks-(myBlocks)]]</i><p>
+[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
 
 # Annotation Details
 
@@ -142,7 +138,7 @@ The required **annotation** ```@ExportToBlocks``` has optional fields, which may
 
 ### Comment
 - The **comment** text appears in a balloon when the Blocks user clicks the blue question-mark icon.  Tell the user **how to use your myBlock**.
-- Must be entered on a **single line**, with no 'line breaks'. This requirement can be met by **joining text strings**; an example is [[below|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Custom-FTC-Blocks-(myBlocks)/#hardware-example-control-a-servo]].
+- Must be entered on a **single line**, with no 'line breaks'. This requirement can be met by **joining text strings**; an example is [below](#hardware-example-control-a-servo).
 - The blue icon will appear only if a custom comment is specified.  The Blocks user can add and remove the blue icon, and can edit its text in the (re-sizeable) balloon.
 
 ### Tooltip
@@ -171,7 +167,7 @@ Two more optional annotation labels, not illustrated here, are:
 - **heading**, such as "My Amazing myBlock"
 - **color**, without quotes, just a color number.  For example 155 is green, 255 is blue.  Check it out!
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Custom-FTC-Blocks-(myBlocks)]]</i><p>
+[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
 
 # More about Parameter Types
 
@@ -181,7 +177,7 @@ Do not type or run the following myBlock example.  Its dummy inputs simply illus
 
 Notice that the Java **parameters** ```uno```, ```parola``` and ```verita``` have **myBlock labels** ```One```, ```Word``` and ```Truth```.  They are allowed to be different.
 
-The **comment** field explains this myBlock to the Blocks user, who can edit or delete the comment.  Only for display here, this sample text appears on multiple lines; normally it must be typed as a single line of text or as joined quotes (example [[below|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Custom-FTC-Blocks-(myBlocks)/#hardware-example-control-a-servo]]).
+The **comment** field explains this myBlock to the Blocks user, who can edit or delete the comment.  Only for display here, this sample text appears on multiple lines; normally it must be typed as a single line of text or as joined quotes (example [below](#hardware-example-control-a-servo)).
 
 A myBlock **tooltip** should be brief.  Note: the four tooltips don't all appear at the same time; each appears with a mouseover.  One is custom, three are auto-generated based on input type.
 
@@ -197,7 +193,7 @@ Some final notes about **parameter types**:
 - For method parameters declared as ```byte```, ```java.lang.Byte```, ```short```, ```java.lang.Short```, ```int```, ```java.lang.Integer```, ```long```, or ```java.lang.Long```, the myBlock will accept any input Block that returns a number and will round that value to the nearest whole number.
 - If your myBlock method uses a parameter with only **one text character**, you may use (instead of type ```String```) type ```char``` or ```java.lang.Character```.  In that case, the myBlock's input socket will accept any Block that returns text and will use **only the first character** in the text string.
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Custom-FTC-Blocks-(myBlocks)]]</i><p>
+[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
 
 # Editing a myBlock
 
@@ -213,7 +209,7 @@ In any case, consider adding **versions** to your myBlock names, such as myGreet
 
 Keep the class name **short and generic**, such as MyBlocks, SampleMyBlocks, Team8604MyBlocks, DrivingMyBlocks, etc.  It will contain all or many related myBlocks, not just one myBlock per the simple examples above.
 
-In that single class, each myBlock method must appear <u>after</u> its own annotation ```@ExportToBlocks```.  That class may contain other methods that are not myBlocks; omit the annotation before any non-myBlock methods.  Such methods might be used to initialize variables, or might be (shared) submethods called by one or more myBlocks.  An example is shown [[far below|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Custom-FTC-Blocks-(myBlocks)/#example-non-myblock-methods]].
+In that single class, each myBlock method must appear <u>after</u> its own annotation ```@ExportToBlocks```.  That class may contain other methods that are not myBlocks; omit the annotation before any non-myBlock methods.  Such methods might be used to initialize variables, or might be (shared) submethods called by one or more myBlocks.  An example is shown [far below](#example-non-myblock-methods).
 
 This tutorial has covered these basic requirements so far:
 - create/store in **org.firstinspires.ftc.teamcode** folder/package
@@ -224,7 +220,7 @@ This tutorial has covered these basic requirements so far:
 
 The rest of this tutorial gives **examples** that you can **re-type in OnBot Java** and **test in Blocks**.  Try making changes and adding features!
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Custom-FTC-Blocks-(myBlocks)]]</i><p>
+[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
 
 # Hardware Example: control a servo
 
@@ -271,7 +267,7 @@ A **different version** (gamepad-controlled, fully commented) of the above Java 
 
 The final ```.sleep``` Block allows any telemetry to remain visible on the DS screen, before this sample OpMode ends.
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Custom-FTC-Blocks-(myBlocks)]]</i><p>
+[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
 
 # Driving Example
 
@@ -295,7 +291,7 @@ As programmer, you could modify this example in many ways, such as:
 - the second and third parameters could be **'hard-coded'** into the myBlock, if they will never change
 - those 2 variables could be initialized in a **non-myBlock method** and used by multiple myBlock methods in that same Java class
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Custom-FTC-Blocks-(myBlocks)]]</i><p>
+[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
 
 # Timer Example
 
@@ -342,7 +338,7 @@ Again, the comment field is the only way to communicate with future users of you
 
 > <i>Note: this tutorial intends for you to **manually type** the Java code above.  OnBot Java helps by suggesting some code as you type, and by entering import statements when classes are used.  Android Studio helps even more.  If you require pre-typed text of this example, click [here](https://github.com/WestsideRobotics/FTCmyBlocks/blob/main/Examples/SampleMyBlocks_v03.java).  The linked copy includes more Java comments, omitted above to focus on the Java code.  Also not shown are the package and import statements.</i>
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Custom-FTC-Blocks-(myBlocks)]]</i><p>
+[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
 
 # Example: non-myBlock methods
 
@@ -375,7 +371,7 @@ Here are the Robot A and Robot B myBlocks, each with its **comment** balloon and
 
 > <i>Note: this tutorial intends for you to **manually type** the Java code above.  If you require pre-typed text of this example, click [here](https://github.com/WestsideRobotics/FTCmyBlocks/blob/main/Examples/SampleMyBlocks_v04.java).  The linked copy includes a proper/full amount of Java commenting, omitted above to focus on the Java code.  Also not shown are the package and import statements.</i>
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Custom-FTC-Blocks-(myBlocks)]]</i><p>
+[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
 
 # Example: Read-Write File Access
 
@@ -411,7 +407,7 @@ Instead, read the file once and store the relevant data in a variable or array. 
 
 The same suggestion might apply to reading sensors and encoders, if the data are not changing and are needed only once.
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Custom-FTC-Blocks-(myBlocks)]]</i><p>
+[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
 
 # Example: Modify Telemetry Settings
 
@@ -431,7 +427,7 @@ Here's the Java code for the method only:
 
 Want to verify this actually works?  Another, slightly more advanced myBlock allows measuring the time between Telemetry updates; it's posted [here](https://github.com/WestsideRobotics/FTCmyBlocks/blob/main/Examples/W_myBlocks_Telemetry_v02.java).  That myBlock can be used in a Blocks program like [this](https://github.com/WestsideRobotics/FTCmyBlocks/blob/main/Examples/W_Telemetry_myBlocks_v02.blk); download the raw **.blk file** and click the **Upload Op Mode** button at the main Blocks menu.  Read all comments and instructions.
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Custom-FTC-Blocks-(myBlocks)]]</i><p>
+[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
 
 # Ideas for Other myBlocks
 
@@ -459,7 +455,7 @@ Here are some tips for efficiency, from the developer Liz Looney:
 
 - Limit the number of parameters. If your myBlock needs certain information that won't change during the OpMode, use an **initialize method** that's called once at the start of the OpMode. The initialize method stores that information, to avoid repeatedly passing the same parameter each time the myBlock is called.
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Custom-FTC-Blocks-(myBlocks)]]</i><p>
+[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
 
 # Summary: Benefits of myBlocks
 
@@ -475,7 +471,7 @@ Here are some tips for efficiency, from the developer Liz Looney:
 
 .
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Custom-FTC-Blocks-(myBlocks)]]</i><p>
+[<p align="right"><i>Return to Top</i>](#introduction-to-myblocks)<p>
 
 
 <i>Questions, comments and corrections to westsiderobotics@verizon.net</i>
