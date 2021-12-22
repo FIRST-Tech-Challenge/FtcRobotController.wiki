@@ -43,17 +43,3 @@
 ### [Troubleshooting](Troubleshooting)
 <br>
 
-
-***
-
-
-
-1.  [Home](Home)
-2.  [The FTC Control System](The-FTC-Control-System)
-3.  [Choosing a Programming Tool](Choosing-a-Programming-Tool)
-4.  [Blocks Tutorial](Blocks-Tutorial)
-5.  [OnBot Java Tutorial](OnBot-Java-Tutorial)
-6.  [Android Studio Tutorial](Android-Studio-Tutorial)
-7.  [Managing Your Control System](Managing-Your-Control-System)
-8.  [Advanced Topics](Advanced-Topics)
-9.  [Troubleshooting](Troubleshooting)
