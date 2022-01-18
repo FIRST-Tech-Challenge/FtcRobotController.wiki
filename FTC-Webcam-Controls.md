@@ -230,6 +230,8 @@ To directly control the color balance temperature, set the webcam to Manual mode
 
 The Logitech C920 defaults to Auto mode for white balance control, and even reverts to Auto in a fresh session, after being set to Manual in a previous session. For other CameraControl settings, some webcams revert to a default value and some preserve their last commanded value.
 
+Full details are described in the [WhiteBalanceControl Javadoc](https://javadoc.io/doc/org.firstinspires.ftc/RobotCore/latest/org/firstinspires/ftc/robotcore/external/hardware/camera/controls/WhiteBalanceControl.html).
+
 [<p align="right"><i>Return to Top</i>](#introduction)<p>
 
 ## Focus Control
