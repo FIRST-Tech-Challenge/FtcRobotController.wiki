@@ -2,7 +2,7 @@
 ## Introduction
 The recent generation of FTC apps (6.2, 7.0 and 7.1) is extremely reliable for pairing, including between **all models of FTC-legal phones**.
 
-When the phones have been properly prepared, FTC pairing is usually **automatic and fast**.  Here is a procedure that addresses various **pre-existing conditions** that can impede pairing.
+When the Android phones have been suitably prepared, pairing via Wi-Fi Direct is **fast** and usually **automatic**.  Here is a procedure that addresses various **pre-existing conditions** that can impede pairing.
 
 This article does not cover the REV Control Hub or REV Driver Hub.
 
