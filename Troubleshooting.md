@@ -1,4 +1,5 @@
 # Index
+  * [FTC Phone Pairing (*Posted 1/31/22*)](Troubleshooting#ftc-phone-pairing-posted-13122)
   * [Problem with Editing a Committed Match in FTC Live Scoring Software v1.1.1 (*Edited 10/25/19*)](Troubleshooting#problem-with-editing-a-committed-match-in-ftc-live-scoring-software-v111-listed-102219)
   * [Problem with the Direction of some GoBilda motors (*Listed 10/3/19*).](Troubleshooting#problem-with-the-direction-of-some-gobilda-motors-listed-10319)
   * [Problem with UVC Webcam support and version 5.2 software (*Listed 09/20/19*)](Troubleshooting#problem-with-uvc-webcam-support-and-version-52-software-listed-092019)
@@ -8,7 +9,8 @@
   * [Manually Connecting to the Blocks Programming Mode Wi-Fi Network](Troubleshooting#manually-connecting-to-the-blocks-programming-mode-wi-fi-network)
   * [Commonly Encountered Problems (Blocks)](Troubleshooting#commonly-encountered-problems-blocks)
 
-# Commonly Encountered Problems
+### FTC Phone Pairing (*Posted 1/31/22*)
+When the Android phones have been suitably prepared, pairing via Wi-Fi Direct is fast and usually automatic. [**Here is a procedure**](https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/FTC-Phone-Pairing) that addresses various **pre-existing conditions that can impede pairing**.
 
 ### Problem with Editing a Committed Match in FTC Live Scoring Software v1.1.1 (*Edited 10/25/19*)
 There is a [known bug](https://github.com/FIRST-Tech-Challenge/scorekeeper/issues/430) in the FTC Live v1.1.1 software that causes problems if you try to edit a match that has already been committed in the system.  If you do this, the edit match page might display all zero/blank values even though the committed match should have non-zero values.    Thankfully, when this happens, the match data is still stored in the database and the results have not been lost.  Only the screen displays empty values for the edited match.
