@@ -164,8 +164,8 @@ Again, the annotation ```@ExportToBlocks``` **must** appear immediately before e
 
 Two more optional annotation labels, not illustrated here, are:
 
-- **heading**, such as "My Amazing myBlock"
-- **color**, without quotes, just a color number.  For example 155 is green, 255 is blue.  Check it out!
+- **heading**, such as "My Amazing myBlock".  The default heading is "call Java method".
+- **color**, without quotes, just a color number (hue).  For example 155 is green, 255 is blue.  Default is 289.  Check it out!
 
 [<p align="right"><i>Return to Top</i>](#introduction)<p>
 
