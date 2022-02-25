@@ -3,7 +3,6 @@ This wiki contains tutorials that demonstrate how to configure, program, and ope
 | Required Item(s) | Image |
 | ----------- | :---: |
 | Two (2) _FIRST_-approved* Android smartphones. <br/><br/> <p align="center">Or...</p>  One (1) Control Hub and one (1) _FIRST_-approved* Android smartphone.<br/><br/><sub><sup>***For a list of _FIRST_-approved Android smartphones, refer to the current FTC Game Manual Part 1, rule \<RE06\>.**</sub></sup> | [[/images/Required-Materials/twoAndroidPhones.jpg]] <br/><br/>Or... <br/><br/> [[/images/Required-Materials/ControlHubAndPhone.jpg]]|
-| A Google account (available for free from Google) to access the Google Play store. | [[/images/Required-Materials/GoogleAccount.jpg]] |
 | Wireless Internet access. | [[/images/Required-Materials/WiFiSymbol.jpg]] |
 | Laptop with Microsoft Windows 7, 8 or 10 and Wi-Fi capability.<br/><br/>Note that your laptop should have the most current service packs and system updates from Microsoft.<br/><br/>If you are using a different type of machine (such as a Chromebook, Android Tablet, etc.) as your programming device, the steps might differ slightly on how to access the Programming Server on the Robot Controller. Refer to your device's user documentation for details on how to connect to a Wi-Fi network. | [[/images/Required-Materials/Laptop.jpg]] |
 | Javascript-enabled web browser (Google Chrome is the recommended browser). | [[/images/Required-Materials/ChromeBrowser.jpg]] |
@@ -19,3 +18,7 @@ This wiki contains tutorials that demonstrate how to configure, program, and ope
 | If you are using a smartphone as your Robot Controller, you will need a USB Type A male to type mini-B male cable. <br/><br/>Control Hub users do not need this cable. | [[/images/Required-Materials/USBTypeACable.jpg]] |
 |  If you are using a smartphone as your Robot Controller, you will need two (2) micro USB OTG adapters. <br/><br/>If you are using a Control Hub as your Robot Controller, you will need one (1) micro USB OTG adapter. | [[/images/Required-Materials/OTGAdapter.jpg]] [[/images/Required-Materials/OTGAdapter.jpg]]|
 | Logitech F310 USB Gamepad. | [[/images/Required-Materials/LogitechF310.jpg]] |
+
+<!-- Removed 2/24/2022
+| A Google account (available for free from Google) to access the Google Play store. | [[/images/Required-Materials/GoogleAccount.jpg]] | -->
+
