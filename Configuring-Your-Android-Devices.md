@@ -28,6 +28,12 @@ The official rules of the FIRST Tech Challenge (see \<RS01\>) require that you c
 
 If, for example, a team has a team number of 9999 and the team has multiple sets of phones, the team might decide to name one phone “9999-C-RC” for the Robot Controller and the other phone “9999-C-DS” for the Driver Station.  The “-C” indicates that these devices belong to the third set of phones for this team.
 
+The name of a Robot Controller phone can be changed in the RC app, using instructions [here](https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Managing-a-Smartphone-Robot-Controller#changing-the-name).  It can also be changed at the _Manage_ page from the RC app, a paired DS app, or a connected laptop; click `Apply Wi-Fi Settings` when done.
+
+The name of a Driver Station phone can be changed in the DS app, using instructions [here](https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Managing-a-Smartphone-Driver-Station#changing-the-name).
+
+As an alternate, the device names can be changed at the Android system level, as described below.
+
 NOTE: it will take an estimated 5 minutes per phone to complete this task.
 
 | Step| Image |
