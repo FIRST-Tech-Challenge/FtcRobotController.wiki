@@ -1,7 +1,7 @@
 ### Changing the Name
 In order to comply with game manual rule \<RS01\>, the name of the Robot Controller (RC) smartphone should be changed.
 
-This can be done in the RC app or in a paired DS app, as described below.
+This can be done in the RC app or in a paired DS app, as described below.  (These steps also work for changing the name of a Control Hub, from a paired DS app.)
 
 As an alternate, [these instructions](Configuring-Your-Android-Devices#renaming-your-smartphones) show how to rename a smartphone using the Android Settings activity of the phone.
 
