@@ -27,8 +27,13 @@ This section contains helpful tips on how to manage your Control System.  It ass
     * [Updating the Driver Station App](Managing-a-Smartphone-Driver-Station#Updating-the-Driver-Station-App)
 
 4. [Using a Second Expansion Hub](Using-Two-Expansion-Hubs)
-
-
+    * [Introduction](Using-Two-Expansion-Hubs#introduction)
+    * [Equipment Needed](Using-Two-Expansion-Hubs#equipment-needed)
+    * [Checking the Address of an Expansion Hub](Using-Two-Expansion-Hubs#checking-the-address-of-an-expansion-hub)
+    * [Changing the Address of an Expansion Hub](Using-Two-Expansion-Hubs#changing-the-address-of-an-expansion-hub)
+    * [Warning: Expansion Hub "Expansion Hub 2" is missing](Using-Two-Expansion-Hubs#warning-expansion-hub-expansion-hub-2-is-missing)
+    * [Connecting the Two Expansion Hubs](Using-Two-Expansion-Hubs#connecting-the-two-expansion-hubs)
+    * [Configuring Your Expansion Hubs](Using-Two-Expansion-Hubs#configuring-your-expansion-hubs)
 
 
 
