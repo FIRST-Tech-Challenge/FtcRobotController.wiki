@@ -44,7 +44,7 @@ It's often helpful when troubleshooting problems with the Control System to down
 | 3. Use a text editor such as [Notepad++](https://notepad-plus-plus.org/) or Microsoft's WordPad to open and view the contents of the log file.  Note that the Windows app, Notepad, will not properly display the contents of the log file.<br/><br/><p align="center">[[/images/Managing-a-Control-Hub/notepadplusplus.jpg]]|
 
 ### Updating the Expansion Hub Firmware
-The Robot Controller connects to a REV Robotics Expansion Hub using a USB connection.  The purpose of the Expansion Hub is to facilitate communication between the Robot Controller and the motors, servos, and sensors of the robot.  Periodically, REV Robotics will release new versions of the firmware which contains fixes and improvements for the Expansion Hub.  The firmware releases are in the form of a binary (".bin") file.
+A Robot Controller phone connects to a standalone REV Robotics Expansion Hub using a USB connection.  The purpose of the Expansion Hub is to facilitate communication between the Robot Controller and the motors, servos, and sensors of the robot.  Periodically, REV Robotics may release new versions of the firmware which contains fixes and improvements for the Expansion Hub.  The firmware releases are in the form of a binary (".bin") file.
 
 The [REV Hardware Client](https://docs.revrobotics.com/rev-control-system/managing-the-control-system/rev-hardware-client) software can update the firmware of an Expansion Hub plugged directly into the computer via USB cable.
 
