@@ -1,15 +1,15 @@
 ### Changing the Name
-In order to comply with game manual rule \<RS01\>, the name of the Robot Controller's smartphone should be changed.
+In order to comply with game manual rule \<RS01\>, the name of the Robot Controller (RC) smartphone should be changed.
 
-[This tutorial](Configuring-Your-Android-Devices#renaming-your-smartphones) demonstrates how to rename a smartphone using the Android Settings activity of the phone.
+This can be done in the RC app or in a paired DS app, as described below.
 
-You can also use the FTC app to change the Robot Controller phone's name.
+As an alternate, [these instructions](Configuring-Your-Android-Devices#renaming-your-smartphones) show how to rename a smartphone using the Android Settings activity of the phone.
 
-**Important Note:** Once the name of your Robot Controller is changed, you might need to reconnect your devices (Driver Station and programming laptop/Chromebook) to the newly changed network.
+**Important Note:** Once the name of your Robot Controller is changed, you might need to reconnect your devices (Driver Station and programming laptop) to the newly changed network.
 
 | Changing the Name of a Robot Controller|
 | ---- |
-| 1. On the Robot Controller phone, touch the three dots in the upper right hand corner to display a pop-up menu.<br/><br/><p align="center">[[/images/Managing-a-Smartphone-Robot-Controller/touchThreeDots.jpg]]</p>|
+| 1. On the Robot Controller phone or paired Driver Station phone, touch the three dots in the upper right hand corner to display a pop-up menu.<br/><br/><p align="center">[[/images/Managing-a-Smartphone-Robot-Controller/touchThreeDots.jpg]]</p>|
 | 2. Select the _Settings_ menu item from the pop-up menu.<br/><br/><p align="center">[[/images/Managing-a-Smartphone-Robot-Controller/selectSettings.jpg]]|
 | 3. Click on _Robot Controller Name_ on the _ROBOT CONTROLLER SETTINGS_ page.<br/><br/><p align="center">[[/images/Managing-a-Smartphone-Robot-Controller/clickRobotControllerName.jpg]]|
 | 4.Specify the new Robot Controller Name and press _OK_ to accept the changes. <br/><br/><p align="center">[[/images/Managing-a-Smartphone-Robot-Controller/specifyNewRobotControllerName.jpg]]|
