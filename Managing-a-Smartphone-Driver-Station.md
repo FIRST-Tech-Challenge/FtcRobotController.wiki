@@ -1,9 +1,9 @@
 ### Changing the Name
-In order to comply with game manual rule \<RS01\>, the name of the Driver Station's smartphone should be changed.
+In order to comply with game manual rule \<RS01\>, the name of the Driver Station (DS) smartphone should be changed.
 
-[This tutorial](Configuring-Your-Android-Devices#renaming-your-smartphones) demonstrates how to rename a smartphone using the Android Settings activity of the phone.
+This can be done in the DS app, as described below.
 
-You can also use the FTC app to change the Driver Station phone's name.
+As an alternate, [these instructions](Configuring-Your-Android-Devices#renaming-your-smartphones) show how to rename a smartphone using the Android Settings activity of the phone.
 
 | Changing the Name of a Driver Station|
 | ---- |
