@@ -3,7 +3,7 @@ By default, the Control Hub has a name that begins with the phrase "FTC-" and en
 
 The name of a Control Hub (or Robot Controller phone) can be changed from a paired DS app, as shown [here](https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Managing-a-Smartphone-Robot-Controller#changing-the-name).
 
-As an alternate, you can change the name of a Control Hub at the _Manage_ page from a connected Driver Station or laptop, as described below.
+As an alternate, you can change the name of a Control Hub at the _Manage_ page from a connected Driver Station or laptop, as described below.  Click `Apply Wi-Fi Settings` when done.
 
 **Important Note:** Changing the name of a Control Hub changes the name of the Hub's wireless network.  Once the name is changed, you will have to connect your devices (Driver Station and programming laptop) to the new network.
 
