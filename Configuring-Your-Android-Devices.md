@@ -9,6 +9,8 @@ Teams who are using a Control Hub with the integrated Robot Controller will only
 
 <p align="center">[[/images/Configuring-Your-Android-Devices/ControlHubAndPhone.jpg]]<p>
 
+References to the Driver Station smartphone may instead apply to the [REV Driver Hub](https://docs.revrobotics.com/rev-control-system/driver-hub-gs), which is preloaded with the FTC Driver Station (DS) app.
+
 **IMPORTANT NOTE:** Eventually the Control Hub will need be renamed so that its name complies with Game Manual rule 
 \<RS01\>, but for now we will use the Control Hub with its default name.  You can learn how to manage a Control Hub (and modify its name, password, etc.) in [this tutorial](Managing-a-Control-Hub).  
 
