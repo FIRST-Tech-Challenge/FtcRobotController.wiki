@@ -27,6 +27,7 @@
      * [Custom Model, Blocks](Using-a-Custom-TensorFlow-Model-with-Blocks)
      * [Custom Model, Java](Using-a-Custom-TensorFlow-Model-with-Java)
      * [Everyday Objects](Using-a-TensorFlow-Pretrained-Model-to-Detect-Everyday-Objects)
+* [Datalogging - **<i>new!</i>**](Datalogging)
 * [Webcam Controls](FTC-Webcam-Controls)
 * [Custom Blocks (myBlocks)](Custom-FTC-Blocks-(myBlocks))
 * [External Libraries](External-Libraries-in-OnBot-Java-and-Blocks)
