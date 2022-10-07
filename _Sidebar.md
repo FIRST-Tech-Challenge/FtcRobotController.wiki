@@ -27,6 +27,7 @@
      * [Custom Model, Blocks](Using-a-Custom-TensorFlow-Model-with-Blocks)
      * [Custom Model, Java](Using-a-Custom-TensorFlow-Model-with-Java)
      * [Everyday Objects](Using-a-TensorFlow-Pretrained-Model-to-Detect-Everyday-Objects)
+* [FTC Single Hub - **<i>new!</i>**](FTC-Single-Hub)
 * [Datalogging - **<i>new!</i>**](Datalogging)
 * [Webcam Controls](FTC-Webcam-Controls)
 * [Custom Blocks (myBlocks)](Custom-FTC-Blocks-(myBlocks))
