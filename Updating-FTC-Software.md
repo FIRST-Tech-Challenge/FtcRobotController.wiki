@@ -11,7 +11,7 @@ Links are provided at the sidebar (right side of this page) and further below, b
 
 If your desktop or laptop computer is **not running Windows**, see the sidebar or scroll down to the [**update links**](https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Updating-FTC-Software#Links-to-Updating-Instructions).
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki#Updating-FTC-Software]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Updating-FTC-Software]]</i><p>
 
 ## REV Hardware Client (RHC)
 
@@ -47,7 +47,7 @@ That's all for now!  You will use these files later, when updating various FTC d
 
 <i>More info about the RHC is [here](https://docs.revrobotics.com/rev-hardware-client/) at REV Robotics' excellent documentation site.</i>
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki#Updating-FTC-Software]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Updating-FTC-Software]]</i><p>
 
 ## Links to Updating Instructions
 
@@ -63,7 +63,7 @@ That's all for now!  You will use these files later, when updating various FTC d
 
 - [**Software tools**](https://github.com/FIRST-Tech-Challenge/FtcRobotController/6.-Updating-FTC-Software-Tools): REV Hardware Client, Software Manager
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki#Updating-FTC-Software]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Updating-FTC-Software]]</i><p>
 
 <i>Questions, comments and corrections to westsiderobotics@verizon.net</i>
 
