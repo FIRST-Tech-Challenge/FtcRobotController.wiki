@@ -61,7 +61,7 @@ That's all for now!  You will use these files later, when updating various FTC d
 
 - Operating System: [**REV Driver Hub OS**](https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/5.-Updating-the-Driver-Hub-OS)
 
-- [**Software tools**](https://github.com/FIRST-Tech-Challenge/FtcRobotController/6.-Updating-FTC-Software-Tools): REV Hardware Client, Software Manager
+- [**Software tools**](https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/6.-Updating-FTC-Software-Tools): REV Hardware Client, Software Manager
 
 <p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Updating-FTC-Software]]</i><p>
 
