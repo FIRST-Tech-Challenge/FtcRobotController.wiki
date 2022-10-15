@@ -13,6 +13,13 @@
 * [Robot Controller (RC)](Managing-a-Smartphone-Robot-Controller)
 * [Driver Station (DS)](Managing-a-Smartphone-Driver-Station)
 * [Two Expansion Hubs](Using-Two-Expansion-Hubs)
+* [Updating FTC Software - **<i>new!</i>**](Updating-FTC-Software)
+     * [DS App](1.-Updating-the-DS-App)
+     * [RC App](2.-Updating-the-RC-App)
+     * [Hub Firmware](3.-Updating-Hub-Firmware)
+     * [Control Hub OS](4.-Updating-the-Control-Hub-OS)
+     * [Driver Hub OS](5.-Updating-the-Driver-Hub-OS)
+     * [Software Tools](6.-Updating-FTC-Software-Tools)
 
 ### [Advanced Topics](Advanced-Topics)
 * [Control Hub Webcam](Using-an-External-Webcam-with-Control-Hub)
