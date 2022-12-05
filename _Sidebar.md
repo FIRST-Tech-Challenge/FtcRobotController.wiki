@@ -36,6 +36,7 @@
      * [Everyday Objects](Using-a-TensorFlow-Pretrained-Model-to-Detect-Everyday-Objects)
 * [FTC Single Hub - **<i>new!</i>**](FTC-Single-Hub)
 * [Datalogging - **<i>new!</i>**](Datalogging)
+* [Universal IMU Interface - **<i>new!</i>**](Universal-IMU-Interface)
 * [Webcam Controls](FTC-Webcam-Controls)
 * [Custom Blocks (myBlocks)](Custom-FTC-Blocks-(myBlocks))
 * [External Libraries](External-Libraries-in-OnBot-Java-and-Blocks)
