@@ -1,3 +1,6 @@
+
+Note: for Smartphone **pairing issues**, see this [**troubleshooting guide**](https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/FTC-Phone-Pairing).
+
 ### Changing the Name
 In order to comply with game manual rule \<RS01\>, the name of the Robot Controller (RC) smartphone should be changed.
 
