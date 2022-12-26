@@ -1,6 +1,6 @@
 
 ## Introduction
-The recent generation of FTC apps (6.2, 7.0 and 7.1) is extremely reliable for pairing, including between **all models of FTC-legal phones**.
+The recent generation of FTC apps (after 6.2, 7.0 and 7.1) is extremely reliable for pairing, including between **all models of FTC-legal phones**.
 
 When the Android phones have been suitably prepared, pairing via Wi-Fi Direct is **fast** and usually **automatic**.  Here is a procedure that addresses various **pre-existing conditions** that can impede pairing.
 
@@ -53,9 +53,9 @@ f. repeat above steps on DS phone.
 
 ## Pairing
 
-1. On RC phone: open the current season's RC app (now 7.0 or 7.1).  Check Self Inspect for any RC issues.
+1. On RC phone: open the current season's RC app (now 8.0 or 8.1.1).  Check Self Inspect for any RC issues.
 
-2. On DS phone: open the current season's DS app (now 7.0, 7.0.1 or 7.1).  Check Self Inspect for any DS issues.
+2. On DS phone: open the current season's DS app (now 8.0 or 8.1.1).  Check Self Inspect for any DS issues.
 
 3. On DS phone: Menu (3 dots)/Settings.  Confirm 'Pairing Method' is Wi-Fi Direct.  Open 'Pair with Robot Controller'.  (Do not pair using phone/Android menu.)
 
