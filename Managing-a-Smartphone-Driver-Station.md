@@ -2,6 +2,8 @@
 
 The [REV Driver Hub](https://docs.revrobotics.com/rev-control-system/driver-hub-gs) is preloaded with the FTC Driver Station (DS) app.  The procedures described below for a DS phone, also apply to a REV Driver Hub.
 
+For Smartphone **pairing issues**, see this [**troubleshooting guide**](https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/FTC-Phone-Pairing).
+
 ### Changing the Name
 In order to comply with game manual rule \<RS01\>, the name of the Driver Station (DS) smartphone should be changed.
 
