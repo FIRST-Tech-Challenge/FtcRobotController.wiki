@@ -18,7 +18,7 @@ As of Freight Frenzy in 2021-2022, these are legal FTC phones:
 - Motorola Moto E5 (XT1920)
 - Motorola Moto E5 Play (XT1921)
 
-[<p align="right"><i>Return to Top</i>](#introduction)<p>
+<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/FTC-Phone-Pairing]]</i><p>
 
 ## Phone Cleanup and Prep
 
@@ -49,7 +49,7 @@ e. Force quit to device home screen.  Swipe down twice from top, do this in orde
 
 f. repeat above steps on DS phone.
 
-[<p align="right"><i>Return to Top</i>](#introduction)<p>
+<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/FTC-Phone-Pairing]]</i><p>
 
 ## Pairing
 
@@ -63,13 +63,13 @@ f. repeat above steps on DS phone.
 
 5. Look at RC phone, accept the Invitation there.  In rare cases, the Invite prompt is underneath any open windows on the RC phone.  Pairing will happen within seconds.
 
-[<p align="right"><i>Return to Top</i>](#introduction)<p>
+<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/FTC-Phone-Pairing]]</i><p>
 
 ## Summary
 
 The above procedure may seem long, but it covers conditions that should not have been present in the first place.  Going forward, pairing will be **fast and reliable -- usually automatic**.
 
-[<p align="right"><i>Return to Top</i>](#introduction)<p>
+<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/FTC-Phone-Pairing]]</i><p>
 
 =============
 
