@@ -1,5 +1,5 @@
 # Index
-  * [Uninstalling DS app from Control Hub (*Posted 1/4/23*)](Troubleshooting#uninstalling-ds-app-from-control-hub-1423)
+  * [Uninstalling DS app from Control Hub (*Posted 1/4/23*)](Troubleshooting#uninstalling-ds-app-from-control-hub-posted-1423)
   * [FTC Phone Pairing (*Posted 1/31/22*)](Troubleshooting#ftc-phone-pairing-posted-13122)
   * [Problem with Editing a Committed Match in FTC Live Scoring Software v1.1.1 (*Edited 10/25/19*)](Troubleshooting#problem-with-editing-a-committed-match-in-ftc-live-scoring-software-v111-listed-102219)
   * [Problem with the Direction of some GoBilda motors (*Listed 10/3/19*).](Troubleshooting#problem-with-the-direction-of-some-gobilda-motors-listed-10319)
