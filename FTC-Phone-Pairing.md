@@ -8,10 +8,10 @@ This article does not cover the REV Control Hub or REV Driver Hub.
 
 ## Legal Phones
 
-As of Freight Frenzy in 2021-2022, these are legal FTC phones:
+As of POWERPLAY 2022-2023, these are legal FTC phones:
 - Motorola Moto G 2nd Generation
 - Motorola Moto G 3rd Generation
-- Motorola Moto G4 Play (XT1607, XT1609)
+- Motorola Moto G4 Play (XT1607 & XT1609 supported)
 - Motorola Moto G5
 - Motorola Moto G5 Plus
 - Motorola Moto E4 (XT1765, XT1765PP, XT1766, XT1767)
