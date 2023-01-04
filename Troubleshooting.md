@@ -1,4 +1,5 @@
 # Index
+  * [Uninstalling DS app from Control Hub (*Posted 1/4/23*)](Troubleshooting#uninstalling-ds-app-from-control-hub-1423)
   * [FTC Phone Pairing (*Posted 1/31/22*)](Troubleshooting#ftc-phone-pairing-posted-13122)
   * [Problem with Editing a Committed Match in FTC Live Scoring Software v1.1.1 (*Edited 10/25/19*)](Troubleshooting#problem-with-editing-a-committed-match-in-ftc-live-scoring-software-v111-listed-102219)
   * [Problem with the Direction of some GoBilda motors (*Listed 10/3/19*).](Troubleshooting#problem-with-the-direction-of-some-gobilda-motors-listed-10319)
@@ -8,6 +9,9 @@
   * [Motorola E4, G5 and G5 Plus Phones Disconnecting Momentarily (*Reported 10/2018, Updated 11/2018*)](Troubleshooting#motorola-e4-phones-disconnecting-momentarily-reported-102018)
   * [Manually Connecting to the Blocks Programming Mode Wi-Fi Network](Troubleshooting#manually-connecting-to-the-blocks-programming-mode-wi-fi-network)
   * [Commonly Encountered Problems (Blocks)](Troubleshooting#commonly-encountered-problems-blocks)
+
+### Uninstalling DS app from Control Hub (*Posted 1/4/23*)
+To pass FTC Field Inspection, a Control Hub may not legally have an installed Driver Station app.  [**This article**](https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/DS-app-on-Control-Hub) describes a process to **uninstall the DS app** from the Control Hub (a rare situation!).
 
 ### FTC Phone Pairing (*Posted 1/31/22*)
 When the Android phones have been suitably prepared, pairing via Wi-Fi Direct is fast and usually automatic. [**Here is a procedure**](https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/FTC-Phone-Pairing) that addresses various **pre-existing conditions that can impede pairing**.
