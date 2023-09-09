@@ -1,3 +1,9 @@
+
+
+### <i>This page has been updated for the FTC VisionPortal and 2023-2024 CENTERSTAGE game.  See the new version [**here**](https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Custom-TFOD-Model-with-Blocks).</i>
+
+================
+
 ### Introduction
 The Blocks Development Tool includes a sample op mode that demonstrates how a user can load a custom inference model.  In this example, we will load a TensorFlow inference model from a prior FIRST Tech Challenge season.
 
