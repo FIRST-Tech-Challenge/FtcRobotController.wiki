@@ -28,6 +28,9 @@
      * [Overview](Computer-Vision-Overview)
      * [Vuforia Tutorial](Vuforia-for-Blocks)
      * [TensorFlow Tutorial](TensorFlow-for-Blocks)
+* TensorFlow 2023-2024
+     * [Blocks Sample - **<i>new!</i>**](Blocks-Sample-OpMode-for-TFOD)
+     * [Blocks Custom Model - **<i>new!</i>**](Custom-TFOD-Model-with-Blocks)
 * [TensorFlow 2021-2022](Using-TensorFlow-in-Freight-Frenzy)
      * [Blocks Sample](Blocks-Sample-Op-Mode-for-TensorFlow-Object-Detection)
      * [Java Sample](Java-Sample-Op-Mode-for-TensorFlow-Object-Detection)
