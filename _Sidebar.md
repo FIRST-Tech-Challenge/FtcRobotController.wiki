@@ -29,9 +29,11 @@
      * [Vuforia Tutorial](Vuforia-for-Blocks)
      * [TensorFlow Tutorial](TensorFlow-for-Blocks)
 * TensorFlow 2023-2024
-     * [Blocks Sample - **<i>new!</i>**](Blocks-Sample-OpMode-for-TFOD)
-     * [Blocks Custom Model - **<i>new!</i>**](Custom-TFOD-Model-with-Blocks)
-     * [Java Sample - **<i>new!</i>**](Java-Sample-OpMode-for-TFOD)
+     * [Blocks "Easy" Sample - **<i>new!</i>**](Blocks-Sample-OpMode-for-TFOD)
+     * [Blocks Builder/Custom Model - **<i>new!</i>**](Custom-TFOD-Model-with-Blocks)
+     * [Java "Easy" Sample - **<i>new!</i>**](Java-Sample-OpMode-for-TFOD)
+     * [Java Builder/Custom Model - **<i>new!</i>**](TFOD-Sample-OpMode-with-Java-Builder)
+
 * [TensorFlow 2021-2022](Using-TensorFlow-in-Freight-Frenzy)
      * [Blocks Sample](Blocks-Sample-Op-Mode-for-TensorFlow-Object-Detection)
      * [Java Sample](Java-Sample-Op-Mode-for-TensorFlow-Object-Detection)
