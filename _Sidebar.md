@@ -29,7 +29,7 @@
      * [Vuforia Tutorial](Vuforia-for-Blocks)
      * [TensorFlow Tutorial](TensorFlow-for-Blocks)
 * TensorFlow 2023-2024
-     * [Blocks "Easy" Sample - **<i>new!</i>**](Blocks-Sample-OpMode-for-TFOD)
+     * [Blocks Basic Sample - **<i>new!</i>**](Blocks-Sample-OpMode-for-TFOD)
      * [Blocks Builder/Custom Model - **<i>new!</i>**](Custom-TFOD-Model-with-Blocks)
      * [Java "Easy" Sample - **<i>new!</i>**](Java-Sample-OpMode-for-TFOD)
      * [Java Builder/Custom Model - **<i>new!</i>**](TFOD-Sample-OpMode-with-Java-Builder)
