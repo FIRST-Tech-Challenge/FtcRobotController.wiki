@@ -11,6 +11,10 @@ Each inspection screen updates automatically, with or without a Restart Robot.  
 
 The challenge is to maximize useful information in a small screen.  The Self Inspect layout and graphics evolve with FTC requirements; this page clarifies some of the brief but meaningful captions.
 
+**<i>Note: These images show Version 7.0 of the FTC apps.   As of January 2024, the required minimum is Version 9.0 for the CENTERSTAGE season.</i>**
+
+<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/FTC Self Inspect]]</i><p>
+
 ## Device Pairing
 
 Pairing technology is a key aspect of Self Inspect reporting.  Remember that RC phones host via **Wi-Fi Direct**, while Control Hubs host via **Standard, or 'infrastructure', Wi-Fi**.
@@ -231,4 +235,3 @@ Each inspection screen updates automatically, with or without a Restart Robot.  
 =============
 
 <i>Questions, comments and corrections to westsiderobotics@verizon.net</i>
-
