@@ -26,7 +26,6 @@
 * [Webcam & USB Hub](Using-an-External-UVC-Camera-and-a-Powered-USB-Hub)
 * [Computer Vision](Using-Computer-Vision-in-FTC)
      * [Overview](Computer-Vision-Overview)
-     * [Color Processing](FTC-Color-Processing)
      * [Vuforia Tutorial](Vuforia-for-Blocks)
      * [TensorFlow Tutorial](TensorFlow-for-Blocks)
 * TensorFlow 2023-2024
